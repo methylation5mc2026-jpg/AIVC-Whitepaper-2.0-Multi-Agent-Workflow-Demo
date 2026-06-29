@@ -1,0 +1,9 @@
+terms:
+  - term: "AI Virtual Cell"
+    short_definition: "A data-trained computational model family that aims to represent and simulate cellular states and responses across conditions, while remaining dependent on experimental validation."
+  - term: "foundation model"
+    short_definition: "A model pretrained on broad data and adapted to multiple downstream tasks."
+  - term: "perturbation"
+    short_definition: "An intentional change to a biological system, such as gene knockout, gene overexpression, drug treatment, dose change, or time-course intervention."
+  - term: "leakage"
+    short_definition: "A benchmark flaw where test information is indirectly available during training or model selection."

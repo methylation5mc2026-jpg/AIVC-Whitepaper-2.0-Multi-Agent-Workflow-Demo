@@ -1,0 +1,13 @@
+terms:
+  - id: aivc
+    label: "AI Virtual Cell"
+    chapter_first_defined: ch01
+    definition_status: "prototype"
+  - id: perturbation_prediction
+    label: "perturbation prediction"
+    chapter_first_defined: ch01
+    definition_status: "prototype"
+  - id: foundation_model
+    label: "foundation model"
+    chapter_first_defined: ch01
+    definition_status: "prototype"

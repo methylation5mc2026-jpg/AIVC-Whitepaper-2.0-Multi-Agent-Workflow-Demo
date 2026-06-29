@@ -1,0 +1,6 @@
+nodes:
+  - id: ch01
+    title: "什么是 AI Virtual Cell？"
+edges: []
+notes:
+  - "Chapter 1 is the root definition chapter and has no prerequisites inside this prototype."

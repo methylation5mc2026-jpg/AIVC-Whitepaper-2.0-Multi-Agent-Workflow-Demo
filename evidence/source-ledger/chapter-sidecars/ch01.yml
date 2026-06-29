@@ -1,0 +1,123 @@
+chapter: ch01
+status: prototype
+sources:
+  - source_id: ch01-src-001
+    title: "How to build the virtual cell with artificial intelligence: Priorities and opportunities"
+    authors_or_issuer: "Charlotte Bunne et al."
+    year: 2024
+    type: "peer-reviewed perspective"
+    url_or_doi: "https://doi.org/10.1016/j.cell.2024.11.015"
+    evidence_grade: A
+    claims_supported: ["AIVC as multi-scale, multimodal AI model vision", "need for data, evaluation, community standards, and experimental grounding"]
+    limitations: "Perspective and roadmap; not an implemented complete AIVC."
+    status: verified
+  - source_id: ch01-src-002
+    title: "Grow AI virtual cells: three data pillars and closed-loop learning"
+    authors_or_issuer: "Liujia Qian, Zhen Dong, Tiannan Guo"
+    year: 2025
+    type: "Cell Research perspective/commentary"
+    url_or_doi: "https://doi.org/10.1038/s41422-025-01101-y"
+    evidence_grade: A
+    claims_supported: ["data pillars for AIVC", "closed-loop learning emphasis", "limitations of earlier virtual-cell models"]
+    limitations: "Short article; not a benchmark or implementation report."
+    status: verified
+  - source_id: ch01-src-003
+    title: "Transfer learning enables predictions in network biology"
+    authors_or_issuer: "Christina V. Theodoris et al."
+    year: 2023
+    type: "peer-reviewed primary paper"
+    url_or_doi: "https://doi.org/10.1038/s41586-023-06139-9"
+    evidence_grade: A
+    claims_supported: ["Geneformer as a single-cell pretrained model", "about 30 million single-cell transcriptomes used for pretraining", "transfer learning for network biology tasks"]
+    limitations: "Does not demonstrate a complete virtual cell."
+    status: verified
+  - source_id: ch01-src-004
+    title: "scGPT: toward building a foundation model for single-cell multi-omics using generative AI"
+    authors_or_issuer: "Haotian Cui, Chloe Wang, Hassaan Maan, Kuan Pang, Fengning Luo, Nan Duan, Bo Wang et al."
+    year: 2024
+    type: "peer-reviewed primary paper"
+    url_or_doi: "https://doi.org/10.1038/s41592-024-02201-0"
+    evidence_grade: A
+    claims_supported: ["scGPT as generative pretrained transformer for single-cell biology", "over 33 million cells used", "downstream tasks include annotation, integration, perturbation response prediction, and gene network inference"]
+    limitations: "Task performance does not equal full cellular simulation."
+    status: verified
+  - source_id: ch01-src-005
+    title: "Predicting transcriptional outcomes of novel multigene perturbations with GEARS"
+    authors_or_issuer: "Yusuf Roohani, Kexin Huang, Jure Leskovec"
+    year: 2024
+    type: "peer-reviewed primary paper"
+    url_or_doi: "https://doi.org/10.1038/s41587-023-01905-6"
+    evidence_grade: A
+    claims_supported: ["GEARS predicts transcriptional responses to single and multigene perturbations", "task is bounded to perturbational scRNA-seq settings"]
+    limitations: "Does not prove complete causal mechanism understanding; claims depend on datasets and splits."
+    status: verified
+  - source_id: ch01-src-006
+    title: "CZ CELLxGENE Discover Census documentation"
+    authors_or_issuer: "Chan Zuckerberg Initiative"
+    year: 2026
+    type: "official documentation"
+    url_or_doi: "https://chanzuckerberg.github.io/cellxgene-census/"
+    evidence_grade: A
+    claims_supported: ["public single-cell RNA data access", "versioned Census data releases", "query and slicing capabilities"]
+    limitations: "Documentation source; individual datasets require separate citation and quality review."
+    status: verified
+  - source_id: ch01-src-007
+    title: "Open Problems in Single-Cell Analysis: Perturbation Prediction"
+    authors_or_issuer: "Open Problems in Single-Cell Analysis"
+    year: 2026
+    type: "official benchmark documentation"
+    url_or_doi: "https://openproblems.bio/results/perturbation_prediction"
+    evidence_grade: A
+    claims_supported: ["perturbation prediction as formal benchmark task", "small-molecule perturbation gene-expression prediction framing"]
+    limitations: "Benchmark documentation; exact leaderboard interpretation requires current version review."
+    status: verified
+  - source_id: ch01-src-008
+    title: "Perturb-Seq: Dissecting Molecular Circuits with Scalable Single-Cell RNA Profiling of Pooled Genetic Screens"
+    authors_or_issuer: "Atray Dixit et al."
+    year: 2016
+    type: "peer-reviewed primary paper"
+    url_or_doi: "https://doi.org/10.1016/j.cell.2016.11.038"
+    evidence_grade: A
+    claims_supported: ["Perturb-seq links pooled perturbations with single-cell RNA readout", "perturbation data as route to molecular-circuit analysis"]
+    limitations: "Specific experimental design; not a general AIVC model."
+    status: verified
+  - source_id: ch01-src-009
+    title: "A Next Generation Connectivity Map: L1000 Platform and the First 1,000,000 Profiles"
+    authors_or_issuer: "Aravind Subramanian et al."
+    year: 2017
+    type: "peer-reviewed primary paper"
+    url_or_doi: "https://doi.org/10.1016/j.cell.2017.10.049"
+    evidence_grade: A
+    claims_supported: ["large-scale perturbational expression profiles", "L1000 platform as high-throughput readout"]
+    limitations: "Reduced transcriptomic assay; not single-cell and not a full virtual-cell system."
+    status: verified
+  - source_id: ch01-src-010
+    title: "Human Cell Atlas Data Portal"
+    authors_or_issuer: "Human Cell Atlas"
+    year: 2026
+    type: "official data portal"
+    url_or_doi: "https://data.humancellatlas.org/"
+    evidence_grade: A
+    claims_supported: ["public atlas-oriented single-cell data access", "reference-map motivation for human cells"]
+    limitations: "Portal-level source; individual datasets require separate review."
+    status: verified
+  - source_id: ch01-src-011
+    title: "JUMP Cell Painting Hub"
+    authors_or_issuer: "JUMP-Cell Painting Consortium / Broad Institute"
+    year: 2026
+    type: "official dataset/resource documentation"
+    url_or_doi: "https://broadinstitute.github.io/jump_hub/"
+    evidence_grade: A
+    claims_supported: ["cell painting data resources for chemical and genetic perturbation profiling", "image-based profiling relevance to AIVC data layer"]
+    limitations: "Documentation source; specific dataset versions and licenses require release-level review."
+    status: verified
+  - source_id: ch01-src-012
+    title: "Benchmarking algorithms for generalizable single-cell perturbation response prediction"
+    authors_or_issuer: "scPerturBench authors"
+    year: 2025
+    type: "peer-reviewed benchmark paper"
+    url_or_doi: "https://doi.org/10.1038/s41592-025-02980-0"
+    evidence_grade: A
+    claims_supported: ["generalizable perturbation response prediction benchmarking", "need to compare methods across datasets and metrics"]
+    limitations: "Seeded for later benchmark chapter; exact claims not used as Chapter 1 core prose until reviewed in full."
+    status: needs_verification

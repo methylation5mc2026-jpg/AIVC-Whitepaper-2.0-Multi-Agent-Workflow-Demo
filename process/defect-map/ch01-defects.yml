@@ -1,0 +1,23 @@
+chapter: ch01
+status: prototype
+defects:
+  - id: ch01-defect-001
+    severity: medium
+    owner: Wayne
+    description: "Data-layer modality list is dense and needs examples."
+    proposed_fix: "Add a table with modality, what it measures, typical assay, and AIVC limitation."
+  - id: ch01-defect-002
+    severity: medium
+    owner: Petra
+    description: "Benchmark split examples are described abstractly."
+    proposed_fix: "Add concrete ID/OOD split examples in a later benchmark appendix."
+  - id: ch01-defect-003
+    severity: low
+    owner: Delon
+    description: "One benchmark seed is marked needs_verification."
+    proposed_fix: "Review full source before using it for core claims."
+  - id: ch01-defect-004
+    severity: low
+    owner: Bonnie
+    description: "Chapter is a complete skeleton but not yet 5000-9000 Chinese characters of polished book prose."
+    proposed_fix: "Expand examples after source and reader gates."

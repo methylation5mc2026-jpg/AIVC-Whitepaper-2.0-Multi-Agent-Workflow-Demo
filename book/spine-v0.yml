@@ -1,0 +1,9 @@
+book_title: "AIVC Whitepaper 2.0"
+language: "zh-CN"
+status: "prototype"
+chapters:
+  - id: ch01
+    title: "第一章：什么是 AI Virtual Cell？"
+    path: "book/chapters-v0/01-what-is-aivc.md"
+    status: "prototype"
+    primary_goal: "Define AIVC, separate it from neighboring concepts, and introduce the data-model-evaluation loop."

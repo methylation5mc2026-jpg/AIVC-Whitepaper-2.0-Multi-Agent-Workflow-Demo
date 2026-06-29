@@ -1,0 +1,9 @@
+claims:
+  - claim_id: ch01-claim-001
+    risk_level: medium
+    risk: "AIVC definition may sound broader than current evidence."
+    mitigation: "Use source markers and explicit boundary language."
+  - claim_id: ch01-claim-004
+    risk_level: high
+    risk: "Perturbation prediction claims may be mistaken for causal understanding."
+    mitigation: "Require benchmark and causality caveats."
